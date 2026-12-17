@@ -1,30 +1,25 @@
 manifestVersion: 1
 id: pita2peta-hyperhdr
-name: hyperhdr
-tagline: Replace this tagline with your app's tagline
-icon: https://github.com/pita2peta/local-app-store/blob/master/pita2pet-hyperhdr/hyperhdr-icon-256px.png
-category: Development
+category: Utilities
+name: Hyperion
 version: "1.0.0"
-port: 4000
+icon: https://github.com/pita2peta/local-app-store/blob/77716ada6d0fc729a08d539bc0d6b2bed62b9857/pita2pet-hyperhdr/hyperion-256px.png
+tagline: Ambient lighting controller (Hyperion) on umbrelOS
 description: >-
-  Add your app's description here.
-
-
-  You can also add newlines!
-
-developer: Umbrel
-website: https://umbrel.com
-submitter: Umbrel
-submission: https://github.com/getumbrel/umbrel-hello-world-app
-repo: https://github.com/getumbrel/umbrel-hello-world-app
-support: https://github.com/getumbrel/umbrel-hello-world-app/issues
-gallery:
-  - https://i.imgur.com/yyVG0Jb.jpeg
-  - https://i.imgur.com/yyVG0Jb.jpeg
-  - https://i.imgur.com/yyVG0Jb.jpeg
+  Hyperion ambient lighting server running on umbrelOS.
+  Store configuration and presets in persistent data so they can be inspected or shared via umbrelOS folders.
+developer: pita2peta
+website: https://github.com/pita2peta/local-app-store
+submitter: pita2peta
+submission: https://github.com/pita2peta/local-app-store
+repo: https://github.com/pita2peta/local-app-store
+support:https://github.com/pita2peta/local-app-store/issues
+gallery: []
 releaseNotes: >-
-  Add what's new in the latest version of your app here.
+  Renamed to Hyperion and configured persistent data & permissions for shared folder visibility.
 dependencies: []
 path: ""
 defaultUsername: ""
 defaultPassword: ""
+torOnly: false
+port: 8090
