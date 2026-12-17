@@ -1,22 +1,23 @@
 version: "3.7"
 
 services:
-  hyperhdr:
-    image: ccmpbll/hyperhdr:latest
-    container_name: hyperhdr
+  hyperion:
+    image: foorschtbar/hyperion:latest
+    container_name: hyperion
+    restart: unless-stopped
     ports:
       - 8090:8090
       - 8092:8092
       - 19400:19400
       - 19444:19444
       - 19445:19445
-      - 19333:19333
-      - 5568:5568
+    volumes:
+      - ${APP_DATA_DIR}/config:/root/.hyperion
+    environment:
+      - TZ=${TZ:-Asia/Tokyo}
+      - PUID=1000
+      - PGID=1000
+      - UMASK=002
     devices:
       - /dev/video0:/dev/video0
-    environment:
-      - TZ=America/New_York
-    volumes: -${UMBREL_ROOT}/home/Documents/hyperhdr/config:/config
-    restart: unless-stopped
-networks: {}
 
