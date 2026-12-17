@@ -1,14 +1,22 @@
 version: "3.7"
 
 services:
-
-  app_proxy:
+  hyperhdr:
+    image: ccmpbll/hyperhdr:latest
+    container_name: hyperhdr
+    ports:
+      - 8090:8090
+      - 8092:8092
+      - 19400:19400
+      - 19444:19444
+      - 19445:19445
+      - 19333:19333
+      - 5568:5568
+    devices:
+      - /dev/video0:/dev/video0
     environment:
-      # The format here is: <app-id>_<docker-service-name>_1
-      APP_HOST: sparkles-hello-world_server_1
-      APP_PORT: 3000
-    
-  server:
-    image: getumbrel/community-app-store-hello-world:latest
-    user: "1000:1000"
-    init: true
+      - TZ=America/New_York
+    volumes: -${UMBREL_ROOT}/home/Documents/hyperhdr/config:/config
+    restart: unless-stopped
+networks: {}
+
