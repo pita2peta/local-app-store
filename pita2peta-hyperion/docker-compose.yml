@@ -20,4 +20,3 @@ services:
       - UMASK=002
     devices:
       - /dev/video0:/dev/video0
-
