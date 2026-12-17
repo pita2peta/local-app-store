@@ -3,7 +3,7 @@ id: pita2peta-hyperion
 category: Utilities
 name: Hyperion
 version: "1.0.0"
-icon: https://github.com/pita2peta/local-app-store/blob/master/pita2pet-hyperion/hyperion-256px.png?raw=true
+icon: https://raw.githubusercontent.com/pita2peta/local-app-store/main/pita2peta-hyperion/hyperion-256px.png
 tagline: Ambient lighting controller (Hyperion) on umbrelOS
 description: >-
   Hyperion ambient lighting server running on umbrelOS.
@@ -13,7 +13,7 @@ website: https://github.com/pita2peta/local-app-store
 submitter: pita2peta
 submission: https://github.com/pita2peta/local-app-store
 repo: https://github.com/pita2peta/local-app-store
-support:https://github.com/pita2peta/local-app-store/issues
+support: https://github.com/pita2peta/local-app-store/issues
 gallery: []
 releaseNotes: >-
   Renamed to Hyperion and configured persistent data & permissions for shared folder visibility.
